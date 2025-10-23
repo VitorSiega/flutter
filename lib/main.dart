@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgetsLogin/textfieldemail.dart';
 
 void main() {
   runApp(const App());
@@ -26,41 +27,14 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0X4A4442FF),
+      backgroundColor: Colors.black,
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          TextField(
-            decoration: InputDecoration(
-              labelText: "Email",
-              border: OutlineInputBorder(
-                  borderSide: BorderSide(
-                      color: Colors.deepOrange
-                  ),
-              ),
-            ),
-            style: TextStyle(
-              color: Colors.white,
-            ),
-          ),
-
-          TextField(
-            decoration: InputDecoration(
-              border: OutlineInputBorder(
-                  borderSide: BorderSide(
-                      color: Colors.black
-                  )
-              ),
-            ),
-            style: TextStyle(
-                color: Colors.white
-            ),
-          ),
-
-          ElevatedButton(
-            onPressed: (){},
-            child: Text("Logar"),
-          )
+          TextFieldEmail(),
+          SizedBox(height: 25,),
+          TextFieldEmail(),
+          SizedBox(height: 25,),
         ],
       ),
     );
